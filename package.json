@@ -3,7 +3,6 @@
   "version": "1.1.2",
   "private": false,
   "description": "All-in-one OSINT tool for analyzing any website",
-  "repository": "github:    ",
   "homepage": "https://AI Secure  Hub.xyz",
   "license": "MIT",
   "author": {
@@ -12,7 +11,7 @@
   },
   "funding": {
     "type": "github",
-    "url": " sponsors/  AI Secure  Hub"
+    "url": "sponsors/AI Secure Hub"
   },
   "scripts": {
     "dev": "netlify dev",
