@@ -5,31 +5,31 @@
   publish = "build"
   functions = "api"
 
-# Environmental variables and build configuration
+# Build environment
 [build.environment]
   CI = "false"
+  NODE_VERSION = "22"
 
-# Redirect the /api/* path to the lambda functions
+# Redirect API requests to Netlify Functions
 [[redirects]]
   from = "/api/*"
   to = "/.netlify/functions/:splat"
-  status = 301
-  force = true
+  status = 200
 
-# For router history mode, ensure pages land on index
+# React SPA routing
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
 
-# Plugins
+# Chromium plugin
 [[plugins]]
   package = "netlify-plugin-chromium"
 
   [plugins.inputs]
   packageManager = "yarn"
 
-# Set any security headers here
+# Security headers
 [[headers]]
   for = "/*"
 
